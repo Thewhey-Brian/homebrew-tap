@@ -1,6 +1,6 @@
 cask "sayso" do
-  version "0.1.1"
-  sha256 "7e95b20a44709155d73bb6b4a73ce590ac718609db1d8fc878ca0cda5a135d7f"
+  version "0.1.2"
+  sha256 "40e95663d6a5bf1a5b6e4aa42ae671293611bcf24d4a23252058cbe9a010f343"
 
   url "https://sayso.rockystonelabs.com/download/Sayso-#{version}.dmg"
   name "Sayso"
