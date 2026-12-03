@@ -1,6 +1,6 @@
 cask "stillwater" do
-  version "0.6.25"
-  sha256 "0933b10da9f17e50e8881a7f57e9507f9d79439b99b3a9ba440d5fdac54f54ec"
+  version "0.6.26"
+  sha256 "a2cc8c87e3807879491512f9248692d127b7ab183e02e64897eecb6d6aa0e322"
 
   url "https://stillwater.rockystonelabs.com/download/Stillwater-#{version}.dmg"
   name "Stillwater"
